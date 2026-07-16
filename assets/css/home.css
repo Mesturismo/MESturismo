@@ -1,0 +1,180 @@
+.hero-new {
+    position: relative;
+    width: 100%;
+    min-height: 90vh;
+    display: flex;
+    overflow: hidden;
+    background: #fdfdfd;
+    font-family: 'Inter', sans-serif;
+}
+.hero-new .left-side {
+    flex: 1.1;
+    background: #fdfdfd;
+    padding: 8rem 2rem 4rem 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+}
+.hero-new .right-side {
+    flex: 0.9;
+    background: #285c4e;
+    position: relative;
+    border-radius: 60px 0 0 60px;
+    padding: 4rem 8% 4rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 1;
+    box-shadow: -15px 0 30px rgba(0,0,0,0.1);
+}
+.hero-title-new {
+    font-size: 5rem;
+    font-weight: 800;
+    color: #285c4e;
+    line-height: 1.1;
+    margin-bottom: 2.5rem;
+}
+.btn-buy-now {
+    border: 2px solid #285c4e;
+    border-radius: 25px;
+    margin-top: 2rem;
+    background: transparent;
+    color: #285c4e;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.btn-buy-now:hover {
+    background: rgba(40, 92, 78, 0.05);
+}
+.btn-buy-now .text {
+    padding: 1rem 2rem;
+}
+.btn-buy-now .icon {
+    background: #285c4e;
+    color: #fff;
+    padding: 1rem 1.5rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+}
+.testimonial {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-top: 4rem;
+}
+.carousel-arrows {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    color: #fff;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+.carousel-arrows i {
+    cursor: pointer;
+    transition: 0.3s;
+    opacity: 0.5;
+}
+.carousel-arrows i:hover {
+    opacity: 1;
+}
+.bottom-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 2rem;
+}
+.cutout-thumbnails {
+    background: #fdfdfd;
+    border-radius: 60px 0 0 60px;
+    padding: 1.5rem 1.5rem 1.5rem 2.5rem;
+    display: flex;
+    gap: 1.5rem;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    box-shadow: -10px 0 20px rgba(0,0,0,0.05);
+}
+.cutout-thumbnails img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: all 0.3s;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+.cutout-thumbnails img.active {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    transform: scale(1.1);
+    border: 2px solid #285c4e;
+}
+.social-icons {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 1.2rem;
+}
+.social-icons i {
+    color: var(--gold, #d4af37);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.social-icons i:hover {
+    color: #fff;
+    transform: translateY(-3px);
+}
+.hero-center-img {
+    position: absolute;
+    top: 55%;
+    left: 65%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    width: 65%;
+    max-width: 900px;
+    pointer-events: none;
+}
+.carousel-wrapper {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.carousel-img {
+    position: absolute;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    filter: drop-shadow(0 30px 40px rgba(0,0,0,0.3));
+}
+
+@media (max-width: 992px) {
+    .hero-new {
+        flex-direction: column;
+    }
+    .hero-new .right-side {
+        border-radius: 60px 60px 0 0;
+        padding: 4rem 2rem;
+    }
+    .hero-center-img {
+        top: 40%;
+        left: 50%;
+        width: 80%;
+    }
+}
